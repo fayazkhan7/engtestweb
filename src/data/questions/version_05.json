@@ -1,0 +1,752 @@
+[
+  {
+    "id": "v5_q1",
+    "version": 5,
+    "questionNumber": 1,
+    "sentenceA": "The flowers smell beautiful.",
+    "sentenceB": "The flowers smells beautiful.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Subject-Verb Agreement",
+    "explanation": "Plural subject 'flowers' takes verb without 's'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 15 }],
+      "sentenceB": [{ "start": 9, "end": 16 }]
+    }
+  },
+  {
+    "id": "v5_q2",
+    "version": 5,
+    "questionNumber": 2,
+    "sentenceA": "I am a doctor.",
+    "sentenceB": "I is a doctor.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "'I' takes 'am', not 'is'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 2, "end": 4 }],
+      "sentenceB": [{ "start": 2, "end": 4 }]
+    }
+  },
+  {
+    "id": "v5_q3",
+    "version": 5,
+    "questionNumber": 3,
+    "sentenceA": "We do not like spinach.",
+    "sentenceB": "We not like spinach.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Negative present simple needs auxiliary 'do/does' + not + base verb.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 3, "end": 7 }],
+      "sentenceB": [{ "start": 3, "end": 6 }]
+    }
+  },
+  {
+    "id": "v5_q4",
+    "version": 5,
+    "questionNumber": 4,
+    "sentenceA": "She has blue eyes.",
+    "sentenceB": "She have blue eyes.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Third-person singular 'she' requires 'has', not 'have'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 4, "end": 7 }],
+      "sentenceB": [{ "start": 4, "end": 8 }]
+    }
+  },
+  {
+    "id": "v5_q5",
+    "version": 5,
+    "questionNumber": 5,
+    "sentenceA": "He is reading a newspaper.",
+    "sentenceB": "He reading a newspaper.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Present continuous requires 'is' + verb-ing.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 3, "end": 6 }],
+      "sentenceB": [{ "start": 3, "end": 3 }]
+    }
+  },
+  {
+    "id": "v5_q6",
+    "version": 5,
+    "questionNumber": 6,
+    "sentenceA": "There is some water.",
+    "sentenceB": "There are some water.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Subject-Verb Agreement",
+    "explanation": "Uncountable nouns use 'there is'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 6, "end": 8 }],
+      "sentenceB": [{ "start": 6, "end": 9 }]
+    }
+  },
+  {
+    "id": "v5_q7",
+    "version": 5,
+    "questionNumber": 7,
+    "sentenceA": "Those apples are red.",
+    "sentenceB": "That apples are red.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Subject-Verb Agreement",
+    "explanation": "Plural 'apples' requires plural demonstrative 'those'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 5 }],
+      "sentenceB": [{ "start": 0, "end": 4 }]
+    }
+  },
+  {
+    "id": "v5_q8",
+    "version": 5,
+    "questionNumber": 8,
+    "sentenceA": "They can dance well.",
+    "sentenceB": "They cans dance well.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Modal Verbs",
+    "explanation": "Modal verbs never take 's'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 5, "end": 8 }],
+      "sentenceB": [{ "start": 5, "end": 9 }]
+    }
+  },
+  {
+    "id": "v5_q9",
+    "version": 5,
+    "questionNumber": 9,
+    "sentenceA": "The earth moves around the sun.",
+    "sentenceB": "The earth move around the sun.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Subject-Verb Agreement",
+    "explanation": "Third-person singular adds 's' to verb.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 14 }],
+      "sentenceB": [{ "start": 9, "end": 13 }]
+    }
+  },
+  {
+    "id": "v5_q10",
+    "version": 5,
+    "questionNumber": 10,
+    "sentenceA": "Where does he work?",
+    "sentenceB": "Where he works?",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Word Order",
+    "explanation": "Questions need auxiliary 'do/does' before subject.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 6, "end": 10 }],
+      "sentenceB": [{ "start": 6, "end": 6 }]
+    }
+  },
+  {
+    "id": "v5_q11",
+    "version": 5,
+    "questionNumber": 11,
+    "sentenceA": "They do not smoke.",
+    "sentenceB": "They not smoke.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Negative present simple needs auxiliary 'do/does' + not + base verb.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 5, "end": 9 }],
+      "sentenceB": [{ "start": 5, "end": 8 }]
+    }
+  },
+  {
+    "id": "v5_q12",
+    "version": 5,
+    "questionNumber": 12,
+    "sentenceA": "It is raining heavily.",
+    "sentenceB": "It raining heavily.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Present continuous requires 'is' + verb-ing.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 3, "end": 6 }],
+      "sentenceB": [{ "start": 3, "end": 3 }]
+    }
+  },
+  {
+    "id": "v5_q13",
+    "version": 5,
+    "questionNumber": 13,
+    "sentenceA": "My parents work in a hospital.",
+    "sentenceB": "My parents works in a hospital.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Subject-Verb Agreement",
+    "explanation": "Plural subject 'parents' takes verb without 's'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 11, "end": 15 }],
+      "sentenceB": [{ "start": 11, "end": 16 }]
+    }
+  },
+  {
+    "id": "v5_q14",
+    "version": 5,
+    "questionNumber": 14,
+    "sentenceA": "She is wearing a red dress.",
+    "sentenceB": "She wearing a red dress.",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Present continuous needs 'is' + verb-ing.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 4, "end": 7 }],
+      "sentenceB": [{ "start": 4, "end": 4 }]
+    }
+  },
+  {
+    "id": "v5_q15",
+    "version": 5,
+    "questionNumber": 15,
+    "sentenceA": "Does it rain often here?",
+    "sentenceB": "Is it rain often here?",
+    "correctAnswer": "A",
+    "cefrLevel": "A1",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Action verbs in questions use 'do/does', not 'be'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 4 }],
+      "sentenceB": [{ "start": 0, "end": 3 }]
+    }
+  },
+  {
+    "id": "v5_q16",
+    "version": 5,
+    "questionNumber": 16,
+    "sentenceA": "We have been married for twenty years.",
+    "sentenceB": "We have been married since twenty years.",
+    "correctAnswer": "A",
+    "cefrLevel": "A2",
+    "grammarCategory": "Prepositions",
+    "explanation": "'For' with duration, 'since' with starting point.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 18, "end": 21 }],
+      "sentenceB": [{ "start": 18, "end": 23 }]
+    }
+  },
+  {
+    "id": "v5_q17",
+    "version": 5,
+    "questionNumber": 17,
+    "sentenceA": "She has already left the office.",
+    "sentenceB": "She has left already the office.",
+    "correctAnswer": "A",
+    "cefrLevel": "A2",
+    "grammarCategory": "Word Order",
+    "explanation": "'Already' goes between auxiliary and main verb in perfect tenses.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 5, "end": 12 }],
+      "sentenceB": [{ "start": 12, "end": 19 }]
+    }
+  },
+  {
+    "id": "v5_q18",
+    "version": 5,
+    "questionNumber": 18,
+    "sentenceA": "This restaurant is worse than that one.",
+    "sentenceB": "This restaurant is more worse than that one.",
+    "correctAnswer": "A",
+    "cefrLevel": "A2",
+    "grammarCategory": "Comparatives and Superlatives",
+    "explanation": "Irregular comparative 'worse', not 'more worse'. No double comparatives.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 17, "end": 22 }],
+      "sentenceB": [{ "start": 17, "end": 26 }]
+    }
+  },
+  {
+    "id": "v5_q19",
+    "version": 5,
+    "questionNumber": 19,
+    "sentenceA": "I have worked here since January.",
+    "sentenceB": "I work here since January.",
+    "correctAnswer": "A",
+    "cefrLevel": "A2",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Present perfect for duration from past to present with 'since'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 2, "end": 11 }],
+      "sentenceB": [{ "start": 2, "end": 6 }]
+    }
+  },
+  {
+    "id": "v5_q20",
+    "version": 5,
+    "questionNumber": 20,
+    "sentenceA": "The bridge was built in 1990.",
+    "sentenceB": "The bridge built in 1990.",
+    "correctAnswer": "A",
+    "cefrLevel": "A2",
+    "grammarCategory": "Passive Voice",
+    "explanation": "Passive: 'was' + past participle. 'Built' alone is past participle, not full passive.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 14 }],
+      "sentenceB": [{ "start": 9, "end": 14 }]
+    }
+  },
+  {
+    "id": "v5_q21",
+    "version": 5,
+    "questionNumber": 21,
+    "sentenceA": "If I won the lottery, I would travel.",
+    "sentenceB": "If I would win the lottery, I would travel.",
+    "correctAnswer": "A",
+    "cefrLevel": "B1",
+    "grammarCategory": "Conditionals",
+    "explanation": "Second conditional: 'if' + past simple, not 'would'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 3, "end": 8 }],
+      "sentenceB": [{ "start": 3, "end": 14 }]
+    }
+  },
+  {
+    "id": "v5_q22",
+    "version": 5,
+    "questionNumber": 22,
+    "sentenceA": "She warned me not to go alone.",
+    "sentenceB": "She warned me that I not go alone.",
+    "correctAnswer": "A",
+    "cefrLevel": "B2",
+    "grammarCategory": "Reported Speech",
+    "explanation": "'Warn' takes object + infinitive (with 'not').",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 20 }],
+      "sentenceB": [{ "start": 9, "end": 26 }]
+    }
+  },
+  {
+    "id": "v5_q23",
+    "version": 5,
+    "questionNumber": 23,
+    "sentenceA": "None of the money is mine.",
+    "sentenceB": "None of the money are mine.",
+    "correctAnswer": "A",
+    "cefrLevel": "B1",
+    "grammarCategory": "Subject-Verb Agreement",
+    "explanation": "'None of' + uncountable noun takes singular verb.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 13, "end": 15 }],
+      "sentenceB": [{ "start": 13, "end": 16 }]
+    }
+  },
+  {
+    "id": "v5_q24",
+    "version": 5,
+    "questionNumber": 24,
+    "sentenceA": "I am used to living in the city.",
+    "sentenceB": "I am used to live in the city.",
+    "correctAnswer": "A",
+    "cefrLevel": "B1",
+    "grammarCategory": "Gerunds and Infinitives",
+    "explanation": "'Used to' (accustomed to) is followed by gerund (-ing).",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 11, "end": 18 }],
+      "sentenceB": [{ "start": 11, "end": 16 }]
+    }
+  },
+  {
+    "id": "v5_q25",
+    "version": 5,
+    "questionNumber": 25,
+    "sentenceA": "The letters have been sent.",
+    "sentenceB": "The letters have sent.",
+    "correctAnswer": "A",
+    "cefrLevel": "B1",
+    "grammarCategory": "Passive Voice",
+    "explanation": "Present perfect passive: 'have been' + past participle.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 13, "end": 23 }],
+      "sentenceB": [{ "start": 13, "end": 21 }]
+    }
+  },
+  {
+    "id": "v5_q26",
+    "version": 5,
+    "questionNumber": 26,
+    "sentenceA": "Never before have I seen such kindness.",
+    "sentenceB": "Never before I have seen such kindness.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "Negative adverbial 'Never before' at start triggers inversion.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 13, "end": 21 }],
+      "sentenceB": [{ "start": 13, "end": 20 }]
+    }
+  },
+  {
+    "id": "v5_q27",
+    "version": 5,
+    "questionNumber": 27,
+    "sentenceA": "He enjoys playing the piano.",
+    "sentenceB": "He enjoys to play the piano.",
+    "correctAnswer": "A",
+    "cefrLevel": "B1",
+    "grammarCategory": "Gerunds and Infinitives",
+    "explanation": "'Enjoy' is followed by gerund (-ing), not infinitive.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 17 }],
+      "sentenceB": [{ "start": 9, "end": 17 }]
+    }
+  },
+  {
+    "id": "v5_q28",
+    "version": 5,
+    "questionNumber": 28,
+    "sentenceA": "By next month, we will have finished the project.",
+    "sentenceB": "By next month, we will finish the project.",
+    "correctAnswer": "A",
+    "cefrLevel": "B2",
+    "grammarCategory": "Verb Tenses",
+    "explanation": "Future perfect ('will have finished') for completion before future time.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 16, "end": 32 }],
+      "sentenceB": [{ "start": 16, "end": 26 }]
+    }
+  },
+  {
+    "id": "v5_q29",
+    "version": 5,
+    "questionNumber": 29,
+    "sentenceA": "Had I known the truth, I would have told you.",
+    "sentenceB": "If I had known the truth, I would have told you.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Conditionals",
+    "explanation": "Inverted third conditional: 'Had I known' = 'If I had known'. Formal.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 9 }],
+      "sentenceB": [{ "start": 0, "end": 12 }]
+    }
+  },
+  {
+    "id": "v5_q30",
+    "version": 5,
+    "questionNumber": 30,
+    "sentenceA": "This shirt needs ironing.",
+    "sentenceB": "This shirt needs to iron.",
+    "correctAnswer": "A",
+    "cefrLevel": "B2",
+    "grammarCategory": "Gerunds and Infinitives",
+    "explanation": "'Need' + gerund has passive meaning. 'Need to iron' is active.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 13, "end": 21 }],
+      "sentenceB": [{ "start": 13, "end": 21 }]
+    }
+  },
+  {
+    "id": "v5_q31",
+    "version": 5,
+    "questionNumber": 31,
+    "sentenceA": "Rarely does she complain.",
+    "sentenceB": "Rarely she complains.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "Negative adverb 'rarely' at start triggers inversion with 'does'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 7, "end": 17 }],
+      "sentenceB": [{ "start": 7, "end": 16 }]
+    }
+  },
+  {
+    "id": "v5_q32",
+    "version": 5,
+    "questionNumber": 32,
+    "sentenceA": "It is crucial that he be told the truth.",
+    "sentenceB": "It is crucial that he is told the truth.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Subjunctive Structures",
+    "explanation": "Mandative subjunctive after 'crucial that': base form 'be'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 23, "end": 25 }],
+      "sentenceB": [{ "start": 23, "end": 26 }]
+    }
+  },
+  {
+    "id": "v5_q33",
+    "version": 5,
+    "questionNumber": 33,
+    "sentenceA": "Having been trained, he got the job.",
+    "sentenceB": "Being trained, he got the job.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Advanced Grammatical Constructions",
+    "explanation": "Perfect participle passive 'having been trained' shows action before main verb.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 18 }],
+      "sentenceB": [{ "start": 0, "end": 13 }]
+    }
+  },
+  {
+    "id": "v5_q34",
+    "version": 5,
+    "questionNumber": 34,
+    "sentenceA": "No sooner had the game started than it rained.",
+    "sentenceB": "No sooner the game had started than it rained.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "'No sooner' triggers past perfect inversion: 'had the game started'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 10, "end": 22 }],
+      "sentenceB": [{ "start": 10, "end": 21 }]
+    }
+  },
+  {
+    "id": "v5_q35",
+    "version": 5,
+    "questionNumber": 35,
+    "sentenceA": "She is known to have been a great singer.",
+    "sentenceB": "She is known to be a great singer.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Passive Voice",
+    "explanation": "Perfect passive infinitive 'to have been' for past. 'To be' = present.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 12, "end": 24 }],
+      "sentenceB": [{ "start": 12, "end": 19 }]
+    }
+  },
+  {
+    "id": "v5_q36",
+    "version": 5,
+    "questionNumber": 36,
+    "sentenceA": "Not only did they arrive late, but they also left early.",
+    "sentenceB": "Not only they arrived late, but they also left early.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "'Not only' at start triggers inversion with 'did'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 17 }],
+      "sentenceB": [{ "start": 9, "end": 16 }]
+    }
+  },
+  {
+    "id": "v5_q37",
+    "version": 5,
+    "questionNumber": 37,
+    "sentenceA": "He behaves as if he were a king.",
+    "sentenceB": "He behaves as if he is a king.",
+    "correctAnswer": "A",
+    "cefrLevel": "B2",
+    "grammarCategory": "Subjunctive Structures",
+    "explanation": "'As if' + past subjunctive 'were' for unreal comparison.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 16, "end": 21 }],
+      "sentenceB": [{ "start": 16, "end": 19 }]
+    }
+  },
+  {
+    "id": "v5_q38",
+    "version": 5,
+    "questionNumber": 38,
+    "sentenceA": "Little did he suspect the trap.",
+    "sentenceB": "Little he suspected the trap.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "Negative 'Little' at start triggers inversion: 'did he suspect'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 5, "end": 14 }],
+      "sentenceB": [{ "start": 5, "end": 13 }]
+    }
+  },
+  {
+    "id": "v5_q39",
+    "version": 5,
+    "questionNumber": 39,
+    "sentenceA": "The boss insisted that everyone be on time.",
+    "sentenceB": "The boss insisted that everyone is on time.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Subjunctive Structures",
+    "explanation": "Mandative subjunctive after 'insisted that': base form 'be'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 27, "end": 29 }],
+      "sentenceB": [{ "start": 27, "end": 30 }]
+    }
+  },
+  {
+    "id": "v5_q40",
+    "version": 5,
+    "questionNumber": 40,
+    "sentenceA": "Such were the conditions that we cancelled the trip.",
+    "sentenceB": "The conditions were such that we cancelled the trip.",
+    "correctAnswer": "A",
+    "cefrLevel": "C2",
+    "grammarCategory": "Advanced Grammatical Constructions",
+    "explanation": "Inversion with 'Such' for emphasis: 'Such were the conditions'. Literary.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 15 }],
+      "sentenceB": [{ "start": 0, "end": 20 }]
+    }
+  },
+  {
+    "id": "v5_q41",
+    "version": 5,
+    "questionNumber": 41,
+    "sentenceA": "Only by asking questions do we learn.",
+    "sentenceB": "Only by asking questions we learn.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "'Only by' at start triggers inversion: 'do we learn'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 15, "end": 20 }],
+      "sentenceB": [{ "start": 15, "end": 18 }]
+    }
+  },
+  {
+    "id": "v5_q42",
+    "version": 5,
+    "questionNumber": 42,
+    "sentenceA": "She avoided being seen by the press.",
+    "sentenceB": "She avoided to be seen by the press.",
+    "correctAnswer": "A",
+    "cefrLevel": "B2",
+    "grammarCategory": "Gerunds and Infinitives",
+    "explanation": "'Avoid' takes gerund. Passive gerund 'being seen'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 21 }],
+      "sentenceB": [{ "start": 9, "end": 21 }]
+    }
+  },
+  {
+    "id": "v5_q43",
+    "version": 5,
+    "questionNumber": 43,
+    "sentenceA": "Were he here, he would help us.",
+    "sentenceB": "If he would be here, he would help us.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Conditionals",
+    "explanation": "Inverted second conditional: 'Were he here' = 'If he were here'. Formal.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 11 }],
+      "sentenceB": [{ "start": 0, "end": 16 }]
+    }
+  },
+  {
+    "id": "v5_q44",
+    "version": 5,
+    "questionNumber": 44,
+    "sentenceA": "The grass needs cutting.",
+    "sentenceB": "The grass needs to cut.",
+    "correctAnswer": "A",
+    "cefrLevel": "B2",
+    "grammarCategory": "Gerunds and Infinitives",
+    "explanation": "'Need' + gerund = passive meaning (needs to be cut).",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 11, "end": 18 }],
+      "sentenceB": [{ "start": 11, "end": 19 }]
+    }
+  },
+  {
+    "id": "v5_q45",
+    "version": 5,
+    "questionNumber": 45,
+    "sentenceA": "Scarcely had I fallen asleep when the alarm rang.",
+    "sentenceB": "Scarcely I had fallen asleep when the alarm rang.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "'Scarcely' at start triggers past perfect inversion.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 22 }],
+      "sentenceB": [{ "start": 9, "end": 21 }]
+    }
+  },
+  {
+    "id": "v5_q46",
+    "version": 5,
+    "questionNumber": 46,
+    "sentenceA": "The house, which has a red roof, is mine.",
+    "sentenceB": "The house, that has a red roof, is mine.",
+    "correctAnswer": "A",
+    "cefrLevel": "B2",
+    "grammarCategory": "Relative Clauses",
+    "explanation": "Non-defining clause (with commas) uses 'which', not 'that'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 10, "end": 15 }],
+      "sentenceB": [{ "start": 10, "end": 14 }]
+    }
+  },
+  {
+    "id": "v5_q47",
+    "version": 5,
+    "questionNumber": 47,
+    "sentenceA": "Had it not been for you, I would have given up.",
+    "sentenceB": "If it had not been for you, I would have given up.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Conditionals",
+    "explanation": "Inverted third conditional. Both correct; A is more formal.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 10 }],
+      "sentenceB": [{ "start": 0, "end": 14 }]
+    }
+  },
+  {
+    "id": "v5_q48",
+    "version": 5,
+    "questionNumber": 48,
+    "sentenceA": "Come rain or shine, the match will go on.",
+    "sentenceB": "Whether rain or shine, the match will go on.",
+    "correctAnswer": "A",
+    "cefrLevel": "C2",
+    "grammarCategory": "Advanced Grammatical Constructions",
+    "explanation": "Fixed subjunctive expression 'Come rain or shine'. B is not standard.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 18 }],
+      "sentenceB": [{ "start": 0, "end": 22 }]
+    }
+  },
+  {
+    "id": "v5_q49",
+    "version": 5,
+    "questionNumber": 49,
+    "sentenceA": "Only later did she realize her mistake.",
+    "sentenceB": "Only later she realized her mistake.",
+    "correctAnswer": "A",
+    "cefrLevel": "C1",
+    "grammarCategory": "Inversion",
+    "explanation": "'Only later' at start triggers inversion: 'did she realize'.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 9, "end": 16 }],
+      "sentenceB": [{ "start": 9, "end": 14 }]
+    }
+  },
+  {
+    "id": "v5_q50",
+    "version": 5,
+    "questionNumber": 50,
+    "sentenceA": "So beautiful was the sunset that we stopped to watch.",
+    "sentenceB": "The sunset was so beautiful that we stopped to watch.",
+    "correctAnswer": "A",
+    "cefrLevel": "C2",
+    "grammarCategory": "Inversion",
+    "explanation": "Inversion with 'So' + adjective: 'So beautiful was the sunset'. Formal/literary.",
+    "differenceHighlight": {
+      "sentenceA": [{ "start": 0, "end": 22 }],
+      "sentenceB": [{ "start": 0, "end": 25 }]
+    }
+  }
+]
